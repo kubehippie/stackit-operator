@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.6.3](https://github.com/kubehippie/stackit-operator/compare/v1.6.2...v1.6.3) (2026-11-30)
+
+### Bugfixes
+
+* **deps:** update golang:1.27.4 docker digest to 87f49b7 ([#90](https://github.com/kubehippie/stackit-operator/issues/90)) ([1eebfbc](https://github.com/kubehippie/stackit-operator/commit/1eebfbc6711277fbb1d0133d6f9d6ec629b3910a))
+
+### Dependencies
+
+* **mise:** update dependency kubectl to v1.37.3 ([#92](https://github.com/kubehippie/stackit-operator/issues/92)) ([c2dee49](https://github.com/kubehippie/stackit-operator/commit/c2dee490f181e6a7c30bf532aeeaa5b9dfc30d82))
+* **mise:** update dependency prek to v0.5.12 ([#94](https://github.com/kubehippie/stackit-operator/issues/94)) ([4637d9b](https://github.com/kubehippie/stackit-operator/commit/4637d9b38f3a68254fb6e2aa3e3687fd513bd9d0))
+* **patch:** update kubernetes monorepo to v0.37.3 ([#93](https://github.com/kubehippie/stackit-operator/issues/93)) ([2840c35](https://github.com/kubehippie/stackit-operator/commit/2840c353cf8873c8591cbfda48b8592a29aa3fe0))
+
 ## [1.6.2](https://github.com/kubehippie/stackit-operator/compare/v1.6.1...v1.6.2) (2026-11-23)
 
 ### Bugfixes
