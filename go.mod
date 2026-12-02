@@ -5,7 +5,7 @@ go 1.26.5
 require (
 	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
-	github.com/stackitcloud/stackit-sdk-go/core v0.27.1
+	github.com/stackitcloud/stackit-sdk-go/core v0.27.2
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1
 	github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.28.1
 	k8s.io/api v0.37.3
