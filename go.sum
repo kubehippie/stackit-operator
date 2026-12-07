@@ -154,8 +154,8 @@ github.com/stackitcloud/stackit-sdk-go/core v0.27.2 h1:jfVARlOHwNVsycx8v9TAlL/+p
 github.com/stackitcloud/stackit-sdk-go/core v0.27.2/go.mod h1:SzK1EGzuBP/MUgUxLyR0mmqOO3h0RbDH6bst7eyqkXE=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.2 h1:+BrdKGDFHRtcW0SrDQdecandtdj+UW56g+rTocvQ2vY=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.2/go.mod h1:wxMj0aNtUk6+9QyMgRg2mNzRZGf+OGCJVs5Pa9i8Rxo=
-github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.28.1 h1:O3/L7L1Xw135WNgGMEhiqYvSNCduha6j6RLgT7E6rtI=
-github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.28.1/go.mod h1:dbjAC3GR1ZZdBrBtNTxk8lCOkjaurZ2EOJ4bWsPlcpw=
+github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.28.2 h1:r17bgyDYrWjttVjBjiYis2nF4tFkUx4dkDwyAscfYHc=
+github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.28.2/go.mod h1:LD8ilb1sZglUWOIaGoL72DqNV/FZJHzRhTXnWY5etDo=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/objx v0.5.3 h1:jmXUvGomnU1o3W/V5h2VEradbpJDwGrzugQQvL0POH4=
 github.com/stretchr/objx v0.5.3/go.mod h1:rDQraq+vQZU7Fde9LOZLr8Tax6zZvy4kuNKF+QYS+U0=
