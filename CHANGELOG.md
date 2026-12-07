@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.7.0](https://github.com/kubehippie/stackit-operator/compare/v1.6.3...v1.7.0) (2026-12-07)
+
+### Bugfixes
+
+* **deps:** update golang:1.27.4 docker digest to 6c84d96 ([#95](https://github.com/kubehippie/stackit-operator/issues/95)) ([f0be1cc](https://github.com/kubehippie/stackit-operator/commit/f0be1cc2068c411588552443e02fdf73db4f86ac))
+
+### Dependencies
+
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([#102](https://github.com/kubehippie/stackit-operator/issues/102)) ([2a69cdc](https://github.com/kubehippie/stackit-operator/commit/2a69cdc6c71f45245e981cd21dee152cbe05fa5f))
+* **mise:** update dependency helm to v4.3.3 ([#104](https://github.com/kubehippie/stackit-operator/issues/104)) ([714b6a9](https://github.com/kubehippie/stackit-operator/commit/714b6a9a4e5e676e15ec25d04d306d977f2b4c1c))
+* **mise:** update dependency helm-docs to v1.15.0 ([#96](https://github.com/kubehippie/stackit-operator/issues/96)) ([2ae548a](https://github.com/kubehippie/stackit-operator/commit/2ae548ad8004f2e35a91beb6e17ef0cf3ad65ba8))
+* **mise:** update dependency helm-docs to v1.15.1 ([#97](https://github.com/kubehippie/stackit-operator/issues/97)) ([56aabb4](https://github.com/kubehippie/stackit-operator/commit/56aabb4a296b8191984484fb2657f23c1c89e8ee))
+* **mise:** update dependency prek to v0.6.0 ([#98](https://github.com/kubehippie/stackit-operator/issues/98)) ([f63d798](https://github.com/kubehippie/stackit-operator/commit/f63d798efc972114ac999257e17c328a3261dcc4))
+* **mise:** update dependency prek to v0.6.1 ([#105](https://github.com/kubehippie/stackit-operator/issues/105)) ([0d56854](https://github.com/kubehippie/stackit-operator/commit/0d5685418fc292d3468d258664d6e42d6c45f26e))
+* **mise:** update dependency tilt to v0.38.0 ([#103](https://github.com/kubehippie/stackit-operator/issues/103)) ([2341dfa](https://github.com/kubehippie/stackit-operator/commit/2341dfaa1a37a28330285a2efb5fb72e3ce800a5))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/core to v0.27.2 ([#99](https://github.com/kubehippie/stackit-operator/issues/99)) ([c59d6b5](https://github.com/kubehippie/stackit-operator/commit/c59d6b5ebbe2e27ba003912d6c8037f8b19e1e56))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/postgresflex to v1.16.1 ([#100](https://github.com/kubehippie/stackit-operator/issues/100)) ([4bc7b82](https://github.com/kubehippie/stackit-operator/commit/4bc7b82247bc4c23ddaa56ea5b9e2d995fb661b3))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/resourcemanager to v0.28.1 ([#101](https://github.com/kubehippie/stackit-operator/issues/101)) ([1df26b2](https://github.com/kubehippie/stackit-operator/commit/1df26b26f7b53fde8d839d6b65002e2e6c1cdd05))
+
 ## [1.6.3](https://github.com/kubehippie/stackit-operator/compare/v1.6.2...v1.6.3) (2026-11-30)
 
 ### Bugfixes
