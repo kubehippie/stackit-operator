@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.8.0](https://github.com/kubehippie/stackit-operator/compare/v1.7.0...v1.8.0) (2026-12-15)
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5 docker digest to 1369415 ([#118](https://github.com/kubehippie/stackit-operator/issues/118)) ([eef2388](https://github.com/kubehippie/stackit-operator/commit/eef2388a69e76ff379437d670337225eb16403f1))
+* **deps:** update golang:1.27.5 docker digest to 69a6673 ([#119](https://github.com/kubehippie/stackit-operator/issues/119)) ([0dbd97e](https://github.com/kubehippie/stackit-operator/commit/0dbd97e284ca2d3a70068e5fbdf21135dc0d6df7))
+
+### Dependencies
+
+* **minor:** update dependency golangci/golangci-lint to v2.16.0 ([05f0769](https://github.com/kubehippie/stackit-operator/commit/05f07698cd772227f3f0e9de221f34602be64dda))
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.36.0 ([#112](https://github.com/kubehippie/stackit-operator/issues/112)) ([28bbe74](https://github.com/kubehippie/stackit-operator/commit/28bbe7458925762476aba7c6a20277eafd96083d))
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.37.0 ([#120](https://github.com/kubehippie/stackit-operator/issues/120)) ([a6d9bcc](https://github.com/kubehippie/stackit-operator/commit/a6d9bcca456a1e621a78b6d0b0907f3cb99710c8))
+* **minor:** update module github.com/onsi/gomega to v1.45.0 ([#113](https://github.com/kubehippie/stackit-operator/issues/113)) ([2afd020](https://github.com/kubehippie/stackit-operator/commit/2afd02067981ca78823ea2b14705b7c3714ecf4b))
+* **mise:** update dependency go to v1.27.5 ([#110](https://github.com/kubehippie/stackit-operator/issues/110)) ([d54de5c](https://github.com/kubehippie/stackit-operator/commit/d54de5c0a03cb641e130437e5e7c71b1311cdbf5))
+* **mise:** update dependency kubectl to v1.37.4 ([#114](https://github.com/kubehippie/stackit-operator/issues/114)) ([75977e1](https://github.com/kubehippie/stackit-operator/commit/75977e11f7cbf390c57a7236b8aaf86c442324a9))
+* **mise:** update dependency yq to v4.55.1 ([#121](https://github.com/kubehippie/stackit-operator/issues/121)) ([425bbbf](https://github.com/kubehippie/stackit-operator/commit/425bbbf66b59f082c3076a4409aeb20592a2c67b))
+* **patch:** update golang docker tag to v1.27.5 ([#111](https://github.com/kubehippie/stackit-operator/issues/111)) ([3aa0c91](https://github.com/kubehippie/stackit-operator/commit/3aa0c9167ed1e9989b2b2c383e3ffe7720431daf))
+* **patch:** update kubernetes monorepo to v0.37.4 ([5c921be](https://github.com/kubehippie/stackit-operator/commit/5c921be005173fb2a2a268498f49acff9e2179ee))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/postgresflex to v1.16.2 ([#106](https://github.com/kubehippie/stackit-operator/issues/106)) ([189be49](https://github.com/kubehippie/stackit-operator/commit/189be4904ab5a89ba3c667186c744cab9109daf9))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/postgresflex to v1.16.3 ([#108](https://github.com/kubehippie/stackit-operator/issues/108)) ([b81551b](https://github.com/kubehippie/stackit-operator/commit/b81551bb9d6ee19211692b7ff26d86ef1aaa32e8))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/resourcemanager to v0.28.2 ([#107](https://github.com/kubehippie/stackit-operator/issues/107)) ([7db0d6c](https://github.com/kubehippie/stackit-operator/commit/7db0d6c9de5b4fc227f32afbbe8d91c1150702b2))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/resourcemanager to v0.28.3 ([#109](https://github.com/kubehippie/stackit-operator/issues/109)) ([86fc95a](https://github.com/kubehippie/stackit-operator/commit/86fc95a2b23c866ce8d3ff4e931f1623423277de))
+
 ## [1.7.0](https://github.com/kubehippie/stackit-operator/compare/v1.6.3...v1.7.0) (2026-12-07)
 
 ### Bugfixes
