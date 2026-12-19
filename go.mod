@@ -7,7 +7,7 @@ require (
 	github.com/onsi/gomega v1.46.0
 	github.com/stackitcloud/stackit-sdk-go/core v0.27.3
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3
-	github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.28.3
+	github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.28.4
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
 	k8s.io/client-go v0.37.4
