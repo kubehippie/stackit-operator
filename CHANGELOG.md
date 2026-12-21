@@ -1,5 +1,31 @@
 # Changelog
 
+## [1.9.0](https://github.com/kubehippie/stackit-operator/compare/v1.8.0...v1.9.0) (2026-12-21)
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5 docker digest to 3e9fdd8 ([#138](https://github.com/kubehippie/stackit-operator/issues/138)) ([e1ba951](https://github.com/kubehippie/stackit-operator/commit/e1ba9517011b483b62b65593237f0448066a39c6))
+* **deps:** update golang:1.27.5 docker digest to 6d027ef ([#136](https://github.com/kubehippie/stackit-operator/issues/136)) ([86fd8a2](https://github.com/kubehippie/stackit-operator/commit/86fd8a26ce3112c88f0d75b5b57732f8121b1f1e))
+
+### Dependencies
+
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.38.0 ([#123](https://github.com/kubehippie/stackit-operator/issues/123)) ([1ce1f9c](https://github.com/kubehippie/stackit-operator/commit/1ce1f9c98882e417890374a5ff32c341d0a49ce2))
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.39.0 ([#134](https://github.com/kubehippie/stackit-operator/issues/134)) ([c662a7a](https://github.com/kubehippie/stackit-operator/commit/c662a7a33bc196fec69c66012c94ee85f01872fd))
+* **minor:** update module github.com/onsi/gomega to v1.46.0 ([#127](https://github.com/kubehippie/stackit-operator/issues/127)) ([bcf9638](https://github.com/kubehippie/stackit-operator/commit/bcf963861f5da4a6e24d93255ab004bc087e8a13))
+* **minor:** update module github.com/onsi/gomega to v1.47.0 ([#135](https://github.com/kubehippie/stackit-operator/issues/135)) ([11feb8a](https://github.com/kubehippie/stackit-operator/commit/11feb8a6d502d192beaa3fc6d15b40a832d903f8))
+* **mise:** update dependency betterleaks to v2 ([#124](https://github.com/kubehippie/stackit-operator/issues/124)) ([df927cf](https://github.com/kubehippie/stackit-operator/commit/df927cfdfd35ef9d611abfa7b19b22937a923243))
+* **mise:** update dependency betterleaks to v2.0.3 ([ef77ec4](https://github.com/kubehippie/stackit-operator/commit/ef77ec455b69f0f07000cc388ff9349dd49cf8e0))
+* **mise:** update dependency helm-docs to v1.16.0 ([#128](https://github.com/kubehippie/stackit-operator/issues/128)) ([904951c](https://github.com/kubehippie/stackit-operator/commit/904951c82d22757260dcac4f56ae6e531b7b1e0d))
+* **mise:** update dependency helm-docs to v1.16.1 ([#130](https://github.com/kubehippie/stackit-operator/issues/130)) ([1617ffe](https://github.com/kubehippie/stackit-operator/commit/1617ffe747cfb2cee510f6094bfe4b0bd744e126))
+* **mise:** update dependency kubectl to v1.38.0 ([ff1c70a](https://github.com/kubehippie/stackit-operator/commit/ff1c70af9aaff84fbe08a0a557291077be885a8b))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.39.1 ([#139](https://github.com/kubehippie/stackit-operator/issues/139)) ([67b2b04](https://github.com/kubehippie/stackit-operator/commit/67b2b048cb22715e7bffab3378a8d1f577fa6e41))
+* **patch:** update module github.com/onsi/gomega to v1.45.1 ([#122](https://github.com/kubehippie/stackit-operator/issues/122)) ([cc81b07](https://github.com/kubehippie/stackit-operator/commit/cc81b07ed2bafc8fa08d0abec14f9d8d767b3984))
+* **patch:** update module github.com/onsi/gomega to v1.47.1 ([#140](https://github.com/kubehippie/stackit-operator/issues/140)) ([6ae4b1d](https://github.com/kubehippie/stackit-operator/commit/6ae4b1d3eef9e0da76c9060e9d0d764188036285))
+* **patch:** update module github.com/onsi/gomega to v1.47.2 ([#142](https://github.com/kubehippie/stackit-operator/issues/142)) ([24ba508](https://github.com/kubehippie/stackit-operator/commit/24ba508478a3c244ec4aa597382e6c0b2ee3e5d9))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/core to v0.27.3 ([#131](https://github.com/kubehippie/stackit-operator/issues/131)) ([4ab9ffd](https://github.com/kubehippie/stackit-operator/commit/4ab9ffd29835deba4ff9c15b37471c4b8b3cb977))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/postgresflex to v1.16.4 ([#132](https://github.com/kubehippie/stackit-operator/issues/132)) ([a351cc4](https://github.com/kubehippie/stackit-operator/commit/a351cc407c17b60c4500527914ea330a568f5e22))
+* **patch:** update module github.com/stackitcloud/stackit-sdk-go/services/resourcemanager to v0.28.4 ([#133](https://github.com/kubehippie/stackit-operator/issues/133)) ([823b730](https://github.com/kubehippie/stackit-operator/commit/823b73039c304e89e2eaa3e558585eb8a48237cd))
+
 ## [1.8.0](https://github.com/kubehippie/stackit-operator/compare/v1.7.0...v1.8.0) (2026-12-15)
 
 ### Bugfixes
