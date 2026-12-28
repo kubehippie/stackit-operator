@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.10.0](https://github.com/kubehippie/stackit-operator/compare/v1.9.0...v1.10.0) (2026-12-28)
+
+### Dependencies
+
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.40.0 ([400f625](https://github.com/kubehippie/stackit-operator/commit/400f625109cb249dad64c5713e74970d1872e130))
+* **minor:** update module github.com/onsi/ginkgo/v2 to v2.41.0 ([#153](https://github.com/kubehippie/stackit-operator/issues/153)) ([f69f904](https://github.com/kubehippie/stackit-operator/commit/f69f90420a03113361c6dd17a990de2a110c3a2a))
+* **mise:** update dependency prek to v0.6.2 ([#141](https://github.com/kubehippie/stackit-operator/issues/141)) ([3504202](https://github.com/kubehippie/stackit-operator/commit/350420207f3c3d8c0659caced17e64016c5509fe))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.1 ([#144](https://github.com/kubehippie/stackit-operator/issues/144)) ([60a744d](https://github.com/kubehippie/stackit-operator/commit/60a744d924ee2d765ae5047c2e23799a949881a4))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.2 ([#146](https://github.com/kubehippie/stackit-operator/issues/146)) ([8df19ce](https://github.com/kubehippie/stackit-operator/commit/8df19cec2be23e9f6adb80c06ef2277996cba55d))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.3 ([#148](https://github.com/kubehippie/stackit-operator/issues/148)) ([fb6c8ce](https://github.com/kubehippie/stackit-operator/commit/fb6c8cee827c008b170ea2ec07d519aeb2ec8ce5))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.4 ([#150](https://github.com/kubehippie/stackit-operator/issues/150)) ([d050f2e](https://github.com/kubehippie/stackit-operator/commit/d050f2e9df67ddb1ceeb3917bde32e178eedd760))
+* **patch:** update module github.com/onsi/ginkgo/v2 to v2.40.5 ([#151](https://github.com/kubehippie/stackit-operator/issues/151)) ([7b71e9b](https://github.com/kubehippie/stackit-operator/commit/7b71e9b84fa61b106077954c57d140ebaaae256f))
+* **patch:** update module github.com/onsi/gomega to v1.47.3 ([#145](https://github.com/kubehippie/stackit-operator/issues/145)) ([6490651](https://github.com/kubehippie/stackit-operator/commit/649065138d436bf419c20f6176d4238ac9e6ed9b))
+* **patch:** update module github.com/onsi/gomega to v1.47.4 ([#147](https://github.com/kubehippie/stackit-operator/issues/147)) ([7b968a0](https://github.com/kubehippie/stackit-operator/commit/7b968a03fdf070a82c83051ad99fbf9e4a32c076))
+* **patch:** update module github.com/onsi/gomega to v1.47.5 ([#149](https://github.com/kubehippie/stackit-operator/issues/149)) ([8777984](https://github.com/kubehippie/stackit-operator/commit/8777984a25b2e23792a71a927e29499d9afcf9ee))
+
 ## [1.9.0](https://github.com/kubehippie/stackit-operator/compare/v1.8.0...v1.9.0) (2026-12-21)
 
 ### Bugfixes
