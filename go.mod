@@ -3,7 +3,7 @@ module github.com/kubehippie/stackit-operator
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.40.5
+	github.com/onsi/ginkgo/v2 v2.41.0
 	github.com/onsi/gomega v1.47.6
 	github.com/stackitcloud/stackit-sdk-go/core v0.27.3
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.4
